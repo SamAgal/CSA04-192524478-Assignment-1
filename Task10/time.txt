@@ -1,0 +1,6 @@
+getpid_loop run1: real 0.06s user 0.01s sys 0.04s
+getpid_loop run2: real 0.06s user 0.04s sys 0.01s
+getpid_loop run3: real 0.06s user 0.02s sys 0.03s
+func_loop run1: real 0.00s user 0.00s sys 0.00s
+func_loop run2: real 0.00s user 0.00s sys 0.00s
+func_loop run3: real 0.00s user 0.00s sys 0.00s

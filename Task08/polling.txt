@@ -1,0 +1,3 @@
+busy polling       delay 0.107 ms, CPU used 1001.03 ms in about 1 s
+5 ms polling       delay 3.298 ms, CPU used 1.51 ms in about 1 s
+blocking (event)   delay 0.129 ms, CPU used 0.02 ms in about 1 s

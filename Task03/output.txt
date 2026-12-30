@@ -1,0 +1,2 @@
+one system call              : 0.07 us
+request/reply to a server    : 1.51 us

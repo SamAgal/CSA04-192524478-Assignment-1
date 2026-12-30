@@ -1,0 +1,2 @@
+lines 33825, bytes 1048576
+read() calls with fopen/fgets on 1 MiB (incl. loader): 259

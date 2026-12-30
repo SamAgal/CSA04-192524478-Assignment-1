@@ -1,0 +1,5 @@
+  PID  PPID STAT CMD
+  749   732 S    ./zombie
+  751   749 Z    [true] <defunct>
+  752   749 Z    [sh] <defunct>
+  753   749 Z    [zombie] <defunct>

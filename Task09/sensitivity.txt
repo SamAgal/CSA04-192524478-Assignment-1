@@ -1,0 +1,4 @@
+case A parts (ns): cache 0.9, memory 9.9, SSD 100.0
+case A: base 110.800 | cache +1 point saves 10.980 | memory +0.1 point saves 9.990
+case B: base 4.978 | cache +1 point saves 1.989 | memory +0.1 point saves 1.998
+case C: base 2.090 | cache +1 point saves 1.090 | memory +0.1 point saves 0.100

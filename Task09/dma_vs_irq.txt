@@ -1,0 +1,4 @@
+interrupt-driven: 536,870,912 interrupts, 1073.7 s CPU (17.9 min)
+DMA, 1 MiB blocks: 2,048 interrupts, 4.10 ms CPU
+600 cameras: 300 MB/s; word interrupts need 150 CPU-seconds per second
+storage: 25.9 TB/day, 778 TB for 30 days

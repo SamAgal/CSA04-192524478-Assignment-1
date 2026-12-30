@@ -1,0 +1,3 @@
+getpid real system call      : 67.2 ns
+clock_gettime via vDSO       : 21.2 ns
+clock_gettime forced syscall : 104.4 ns

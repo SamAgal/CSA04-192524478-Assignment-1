@@ -1,0 +1,4 @@
+cli in user mode             blocked: signal 11 (Segmentation fault)
+hlt in user mode             blocked: signal 11 (Segmentation fault)
+write to kernel address      blocked: signal 11 (Segmentation fault)
+child wrote 9999; parent still sees 1234 (separate address spaces)
