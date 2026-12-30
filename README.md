@@ -1,6 +1,6 @@
 # CSA04 Operating Systems – Assignment 1 (CO1)
 
-- Name: ____________________
+- Name: J.Sam Agal
 - Register number: 192524478
 - Repository: https://github.com/SamAgal/CSA04-192524478-Assignment-1
 - Compiler: gcc 13.3.0
